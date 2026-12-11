@@ -116,42 +116,42 @@ class DialogueBox extends FlxSpriteGroup
 
 			case 'asteroids':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
 
 			case 'weightless':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
 
 			case 'event horizon':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
 
 			case 'ultraviolet':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
 
 			case 'gravity':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
 
 			case 'singularity':
 				hasDialog = true;
-				spacebox.frames = Paths.getSparrowAtlas('space/dialogueBox-space');
+				spacebox.frames = Paths.getSparrowAtlas('dialogueBox-space','space');
 				spacebox.antialiasing = true;
 				spacebox.animation.addByPrefix('spaceOpen', 'Text Box Appear', 20, false);
 				spacebox.animation.addByIndices('normal', 'Text Box Appear', [6], "", 24);
@@ -194,7 +194,7 @@ class DialogueBox extends FlxSpriteGroup
 			if (PlayState.SONG.song.toLowerCase()=='singularity')
 			{
 				portraitLeft = new FlxSprite(180, 100);
-				portraitLeft.frames = Paths.getSparrowAtlas('space/acvoidPics');
+				portraitLeft.frames = Paths.getSparrowAtlas('acvoidPics','space');
 				portraitLeft.animation.addByPrefix('acvoidnormal', 'Void Normal', 20, false);
 				portraitLeft.animation.addByPrefix('acvoidmad', 'Void Mad', 20, false);
 				portraitLeft.animation.addByPrefix('acvoidyell', 'Void Yell', 20, true);
@@ -208,7 +208,7 @@ class DialogueBox extends FlxSpriteGroup
 			else
 			{
 				portraitLeft = new FlxSprite(180, 100);
-				portraitLeft.frames = Paths.getSparrowAtlas('space/voidPics');
+				portraitLeft.frames = Paths.getSparrowAtlas('voidPics','space');
 				portraitLeft.animation.addByPrefix('voidnormal', 'Void Normal', 20, false);
 				portraitLeft.animation.addByPrefix('voidsmug', 'Void Smug', 20, false);
 				portraitLeft.animation.addByPrefix('voidumm', 'Void Umm', 20, false);
@@ -226,7 +226,7 @@ class DialogueBox extends FlxSpriteGroup
 			}
 
 		    portraitRight = new FlxSprite(760, 110);
-	  	    portraitRight.frames = Paths.getSparrowAtlas('space/bfPics');
+	  	    portraitRight.frames = Paths.getSparrowAtlas('bfPics','space');
 		    portraitRight.animation.addByPrefix('bfnormal', 'Bf Normal', 20, false);
 			portraitRight.animation.addByPrefix('bfsmug', 'Bf Smug', 20, false);
 			portraitRight.animation.addByPrefix('bfumm', 'Bf Umm', 20, false);
@@ -259,7 +259,7 @@ class DialogueBox extends FlxSpriteGroup
 			spacebox.updateHitbox();
 			add(spacebox);
 
-			arrowSelect = new FlxSprite(1000, 500).loadGraphic(Paths.image('space/arrow_textbox'));
+			arrowSelect = new FlxSprite(1000, 500).loadGraphic(Paths.image('arrow_textbox','space'));
 			arrowSelect.setGraphicSize(Std.int(arrowSelect.width * 0.3));
 			arrowSelect.antialiasing = true;
 			add(arrowSelect);
@@ -272,7 +272,7 @@ class DialogueBox extends FlxSpriteGroup
 		    spacebox.updateHitbox();
 		    add(spacebox);
 
-			arrowSelect = new FlxSprite(1000, 500).loadGraphic(Paths.image('space/arrow_textbox'));
+			arrowSelect = new FlxSprite(1000, 500).loadGraphic(Paths.image('arrow_textbox','space'));
 			arrowSelect.setGraphicSize(Std.int(arrowSelect.width * 0.3));
 			arrowSelect.antialiasing = true;
 		    add(arrowSelect);

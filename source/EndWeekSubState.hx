@@ -18,7 +18,7 @@ class EndWeekSubState extends MusicBeatState
 	override function create()
 	{
 		super.create();
-		var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('voidend', 'shared'));
+		var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('voidend', 'space'));
 		bg.antialiasing = true;
 		bg.screenCenter();
 		add(bg);

@@ -19,7 +19,6 @@ import flixel.text.FlxText;
 import flixel.util.FlxColor;
 import lime.utils.Assets;
 
-
 #if windows
 import Discord.DiscordClient;
 #end
@@ -32,7 +31,7 @@ class FreeplayState extends MusicBeatState
 
 	var selector:FlxText;
 	public static var curSelected:Int = 0;
-	public static var curDifficulty:Int = 1;
+	public static var curDifficulty:Int = 2;
 
 	var scoreText:FlxText;
 	var comboText:FlxText;
@@ -47,7 +46,16 @@ class FreeplayState extends MusicBeatState
 	var charInputs:String;
 	var secret:String = "STAR";
 
-	static var secretUnlocked:Bool = false;
+	//btw, when compiling, uncomment and comment some of these variables (idk why it needs to be like this)
+
+	static var secretUnlocked:Bool = false; 	//comment this when compiling for debug
+
+	//#if debug									//uncomment this when compiling for debug
+	//	static var secretUnlocked:Bool = true;	//uncomment this when compiling for debug
+	//#else {									//uncomment this when compiling for debug
+	//	static var secretUnlocked:Bool = false;	//uncomment this when compiling for debug
+	//}											//uncomment this when compiling for debug
+	//#end										//uncomment this when compiling for debug
 
 	private var grpSongs:FlxTypedGroup<Alphabet>;
 	private var curPlaying:Bool = false;
@@ -686,7 +694,8 @@ class FreeplayState extends MusicBeatState
 					if (charInputs == secret)
 					{
 						//fr tho this is kinda clunky but it works so i DO NOT CARE LOL
-						FlxG.sound.play(Paths.sound('Unlock', 'shared'), 1.0);
+						//ooga booga =)
+						FlxG.sound.play(Paths.sound('Unlock', 'space'), 1.0);
 
 						secretUnlocked = true;
 

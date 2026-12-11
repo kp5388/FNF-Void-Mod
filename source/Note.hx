@@ -145,7 +145,7 @@ class Note extends FlxSprite
 					updateHitbox();
 
 				case 'spacey':
-					frames = Paths.getSparrowAtlas('NOTE_assets_spacey');
+					frames = Paths.getSparrowAtlas('NOTE_assets_spacey','space');
 
 					for (i in 0...4)
 					{
@@ -163,7 +163,7 @@ class Note extends FlxSprite
 						}
 
 				case 'dark':
-					frames = Paths.getSparrowAtlas('NOTE_assets_dark');
+					frames = Paths.getSparrowAtlas('NOTE_assets_dark','space');
 
 					for (i in 0...4)
 					{

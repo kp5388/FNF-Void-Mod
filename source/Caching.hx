@@ -88,6 +88,12 @@ class Caching extends MusicBeatState
 					continue;
 				images.push(i);
 			}
+			for (i in FileSystem.readDirectory(FileSystem.absolutePath("assets/space/images/characters")))
+				{
+					if (!i.endsWith(".png"))
+						continue;
+					images.push(i);
+				}
 		}
 
 		trace("caching music...");

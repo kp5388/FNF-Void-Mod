@@ -57,7 +57,7 @@ class Cutscene3SubState extends MusicBeatState
 		bg.alpha = 0;
 		
 		void = new FlxSprite(0, 0);
-		void.frames = Paths.getSparrowAtlas('transform_cutscene', 'shared');
+		void.frames = Paths.getSparrowAtlas('transform_cutscene', 'space');
 		void.animation.addByPrefix('init', 'Init', 12, false);
 		void.animation.addByPrefix('glitch1', 'GlitchA', 12, false);
 		void.animation.addByPrefix('glitch2', 'GlitchB', 12, false);
@@ -75,7 +75,7 @@ class Cutscene3SubState extends MusicBeatState
 
 		void.animation.play('init', true);
 
-		var shape:FlxSprite = new FlxSprite(0, 0).loadGraphic(Paths.image('blackShape', 'shared'));
+		var shape:FlxSprite = new FlxSprite(0, 0).loadGraphic(Paths.image('blackShape', 'space'));
 		shape.scrollFactor.set();
 		add(shape);
 
@@ -85,7 +85,7 @@ class Cutscene3SubState extends MusicBeatState
 		shape.alpha = 0;
 
 		particles = new FlxSprite(0, 0);
-		particles.frames = Paths.getSparrowAtlas('transform_particles', 'shared');
+		particles.frames = Paths.getSparrowAtlas('transform_particles', 'space');
 		particles.animation.addByPrefix('succ', 'Succ', 20, true);
 		particles.setGraphicSize(Std.int(particles.width * 1.1));
 		particles.antialiasing = true;
@@ -104,7 +104,7 @@ class Cutscene3SubState extends MusicBeatState
 
 		white.alpha = 0;
 
-		FlxG.sound.play(Paths.sound('Buildup', 'shared'), 1);
+		FlxG.sound.play(Paths.sound('Buildup', 'space'), 1);
 
 		var txt:FlxText = new FlxText(0, 600, FlxG.width,
 			"Press enter to skip",
@@ -121,7 +121,7 @@ class Cutscene3SubState extends MusicBeatState
 		{
 			void.animation.play('glitch1', true);
 
-			FlxG.sound.play(Paths.sound('Static', 'shared'), 0.9);
+			FlxG.sound.play(Paths.sound('Static', 'space'), 0.9);
 
 			bg.alpha = 0.4;
 
@@ -142,7 +142,7 @@ class Cutscene3SubState extends MusicBeatState
 		{
 			void.animation.play('glitch2', true);
 
-			FlxG.sound.play(Paths.sound('Static', 'shared'), 0.9);
+			FlxG.sound.play(Paths.sound('Static', 'space'), 0.9);
 
 			bg.alpha = 0.5;
 
@@ -157,7 +157,7 @@ class Cutscene3SubState extends MusicBeatState
 		{
 			void.animation.play('glitch3', true);
 
-			FlxG.sound.play(Paths.sound('Static', 'shared'), 0.9);
+			FlxG.sound.play(Paths.sound('Static', 'space'), 0.9);
 
 			bg.alpha = 0.6;
 
@@ -179,7 +179,7 @@ class Cutscene3SubState extends MusicBeatState
 		{
 			void.animation.play('dead', true);
 
-			FlxG.sound.play(Paths.sound('VoidSnaps', 'shared'), 1.2);
+			FlxG.sound.play(Paths.sound('VoidSnaps', 'space'), 1.2);
 
 			bg.alpha = 1;
 
@@ -201,7 +201,7 @@ class Cutscene3SubState extends MusicBeatState
 		{
 			void.animation.play('gone', true);
 	
-			FlxG.sound.play(Paths.sound('Static', 'shared'), 0.7);
+			FlxG.sound.play(Paths.sound('Static', 'space'), 0.7);
 					
 		}, 1);
 
@@ -216,7 +216,7 @@ class Cutscene3SubState extends MusicBeatState
 
 			void.animation.play('scream', true);
 		
-			FlxG.sound.play(Paths.sound('VoidScream', 'shared'), 0.7);
+			FlxG.sound.play(Paths.sound('VoidScream', 'space'), 0.7);
 
 			particles.alpha = 1;
 

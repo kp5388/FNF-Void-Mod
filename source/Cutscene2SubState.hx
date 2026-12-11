@@ -42,7 +42,7 @@ class Cutscene2SubState extends MusicBeatState
 		var void:FlxSprite;
 		
 		void = new FlxSprite(0, 0);
-		void.frames = Paths.getSparrowAtlas('week2_cutscene', 'shared');
+		void.frames = Paths.getSparrowAtlas('week2_cutscene', 'space');
 		void.animation.addByPrefix('anim1', 'Cutscene First', 10, true);
 		void.animation.addByPrefix('anim2', 'Cutscene Second', 12, false);
 		void.animation.addByPrefix('anim3', 'Cutscene Third', 12, false);
@@ -56,7 +56,7 @@ class Cutscene2SubState extends MusicBeatState
 
 		void.animation.play('anim1', true);
 
-		FlxG.sound.play(Paths.sound('Ambience', 'shared'), 0.8);
+		FlxG.sound.play(Paths.sound('Ambience', 'space'), 0.8);
 
 		var txt:FlxText = new FlxText(0, 600, FlxG.width,
 			"Press enter to skip",
@@ -82,7 +82,7 @@ class Cutscene2SubState extends MusicBeatState
 
 		new FlxTimer().start(5.1, function(tmr:FlxTimer)
 		{
-			FlxG.sound.play(Paths.sound('BfBeep', 'shared'), 1.0);
+			FlxG.sound.play(Paths.sound('BfBeep', 'space'), 1.0);
 
 		}, 1);
 
@@ -90,14 +90,14 @@ class Cutscene2SubState extends MusicBeatState
 		{
 			void.animation.play('anim3', true);
 
-			FlxG.sound.play(Paths.sound('VoidSurprised', 'shared'), 1.2);
+			FlxG.sound.play(Paths.sound('VoidSurprised', 'space'), 1.2);
 		}, 1);
 
 		new FlxTimer().start(7.4, function(tmr:FlxTimer)
 		{
 			void.alpha = 0;
 
-			FlxG.sound.play(Paths.sound('Cutaway', 'shared'), 1.0);
+			FlxG.sound.play(Paths.sound('Cutaway', 'space'), 1.0);
 		}, 1);
 
 		new FlxTimer().start(11.0, function(tmr:FlxTimer)

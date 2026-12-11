@@ -22,12 +22,12 @@ class EndTrueSubState extends MusicBeatState
 	override function create()
 	{
 		super.create();
-		var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('voidtrueend', 'shared'));
+		var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('voidtrueend', 'space'));
 		bg.antialiasing = true;
 		bg.screenCenter();
 		add(bg);
 
-		thankyou = new FlxSprite().loadGraphic(Paths.image('thankyou', 'shared'));
+		thankyou = new FlxSprite().loadGraphic(Paths.image('thankyou', 'space'));
 		thankyou.antialiasing = true;
 		thankyou.alpha = 0;
 		thankyou.screenCenter();

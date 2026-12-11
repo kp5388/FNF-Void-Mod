@@ -31,7 +31,7 @@ class StoryMenuState extends MusicBeatState
 			['Ultraviolet', 'Gravity', 'Singularity']
 		];
 	}
-	var curDifficulty:Int = 1;
+	var curDifficulty:Int = 2;
 
 	public static var weekUnlocked:Array<Bool> = [];
 

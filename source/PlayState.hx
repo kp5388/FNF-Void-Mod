@@ -108,6 +108,7 @@ class PlayState extends MusicBeatState
 
 	var songLength:Float = 0;
 	var kadeEngineWatermark:FlxText;
+	//var VoidWatermark:FlxText;
 
 	#if windows
 	// Discord RPC variables
@@ -910,7 +911,7 @@ class PlayState extends MusicBeatState
 
 						defaultCamZoom = 0.70;
 
-						var spaceBG:FlxSprite = new FlxSprite(-450, -160).loadGraphic(Paths.image('space/spaceBG'));
+						var spaceBG:FlxSprite = new FlxSprite(-450, -160).loadGraphic(Paths.image('spaceBG','space'));
 						spaceBG.setGraphicSize(Std.int(spaceBG.width * 1.5));
 						spaceBG.updateHitbox();
 						spaceBG.antialiasing = true;
@@ -918,7 +919,7 @@ class PlayState extends MusicBeatState
 						spaceBG.active = false;
 						add(spaceBG);
 						
-						spaceBGflash = new FlxSprite(-450, -160).loadGraphic(Paths.image('space/spaceBGflash'));
+						spaceBGflash = new FlxSprite(-450, -160).loadGraphic(Paths.image('spaceBGflash','space'));
 						spaceBGflash.setGraphicSize(Std.int(spaceBGflash.width * 1.5));
 						spaceBGflash.updateHitbox();
 						spaceBGflash.antialiasing = true;
@@ -929,7 +930,7 @@ class PlayState extends MusicBeatState
 						}
 			
 						holoBoppers = new FlxSprite(-360, -360);
-						holoBoppers.frames = Paths.getSparrowAtlas('space/holoBop');
+						holoBoppers.frames = Paths.getSparrowAtlas('holoBop','space');
 						holoBoppers.animation.addByPrefix('bop', 'Holo Boppers', 24, false);
 						holoBoppers.antialiasing = true;
 						holoBoppers.scrollFactor.set(0.2, 0.2);
@@ -945,7 +946,7 @@ class PlayState extends MusicBeatState
 								{ease: FlxEase.quadInOut});
 						}, 0);
 
-						var spacerocks:FlxSprite = new FlxSprite(-360, -30).loadGraphic(Paths.image('space/spacerocks'));	
+						var spacerocks:FlxSprite = new FlxSprite(-360, -30).loadGraphic(Paths.image('spacerocks','space'));
 						spacerocks.updateHitbox();			
 						spacerocks.antialiasing = true;
 						spacerocks.scrollFactor.set(0.4, 0.4);
@@ -961,14 +962,14 @@ class PlayState extends MusicBeatState
 						}, 0);
 
 						spacestage = new FlxSprite(-500, -330);
-						spacestage.frames = Paths.getSparrowAtlas('space/spacestage');
+						spacestage.frames = Paths.getSparrowAtlas('spacestage','space');
 						spacestage.animation.addByPrefix('bop', 'Stage Bop', 24, false);
 						spacestage.antialiasing = true;
 						spacestage.setGraphicSize(Std.int(spacestage.width * 1.2));
 						spacestage.updateHitbox();
 						add(spacestage);	
 
-						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('space/spacerocksFG'));
+						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('spacerocksFG','space'));
 						spacerocksFG.setGraphicSize(Std.int(spacerocksFG.width * 1.3));
 						spacerocksFG.updateHitbox();			
 						spacerocksFG.antialiasing = true;
@@ -993,7 +994,7 @@ class PlayState extends MusicBeatState
 						if (PlayState.SONG.song.toLowerCase()=='gravity')
 						{	
 							darkSpaceBG = new FlxSprite(-500, -220);
-							darkSpaceBG.frames = Paths.getSparrowAtlas('space/darkSpaceBG');
+							darkSpaceBG.frames = Paths.getSparrowAtlas('darkSpaceBG','space');
 							darkSpaceBG.animation.addByPrefix('bloop', 'Bg Bloop', 6, true);
 							darkSpaceBG.updateHitbox();
 							darkSpaceBG.antialiasing = true;
@@ -1006,7 +1007,7 @@ class PlayState extends MusicBeatState
 						}
 						else
 						{
-							var tintedSpaceBG:FlxSprite = new FlxSprite(-500, -220).loadGraphic(Paths.image('space/tintedSpaceBG'));
+							var tintedSpaceBG:FlxSprite = new FlxSprite(-500, -220).loadGraphic(Paths.image('tintedSpaceBG','space'));
 							tintedSpaceBG.setGraphicSize(Std.int(tintedSpaceBG.width * 1.7));
 							tintedSpaceBG.updateHitbox();
 							tintedSpaceBG.antialiasing = true;
@@ -1018,7 +1019,7 @@ class PlayState extends MusicBeatState
 						if (PlayState.SONG.song.toLowerCase()=='security')
 						{	
 							holoEmptyV = new FlxSprite(-360, -360);
-							holoEmptyV.frames = Paths.getSparrowAtlas('space/holoEmpty-V');
+							holoEmptyV.frames = Paths.getSparrowAtlas('holoEmpty-V','space');
 							holoEmptyV.animation.addByPrefix('bop', 'Holo Boppers', 24, false);
 							holoEmptyV.antialiasing = true;
 							holoEmptyV.scrollFactor.set(0.2, 0.2);
@@ -1037,7 +1038,7 @@ class PlayState extends MusicBeatState
 						else
 						{
 							holoEmpty = new FlxSprite(-360, -360);
-							holoEmpty.frames = Paths.getSparrowAtlas('space/holoEmpty');
+							holoEmpty.frames = Paths.getSparrowAtlas('holoEmpty','space');
 							holoEmpty.animation.addByPrefix('bop', 'Holo Boppers', 24, false);
 							holoEmpty.antialiasing = true;
 							holoEmpty.scrollFactor.set(0.2, 0.2);
@@ -1046,7 +1047,7 @@ class PlayState extends MusicBeatState
 							add(holoEmpty);
 							
 							holoEmptyAlt = new FlxSprite(-360, -360);
-							holoEmptyAlt.frames = Paths.getSparrowAtlas('space/holoEmptyAlt');
+							holoEmptyAlt.frames = Paths.getSparrowAtlas('holoEmptyAlt','space');
 							holoEmptyAlt.animation.addByPrefix('bop', 'Holo Boppers', 24, false);
 							holoEmptyAlt.antialiasing = true;
 							holoEmptyAlt.scrollFactor.set(0.2, 0.2);
@@ -1072,7 +1073,7 @@ class PlayState extends MusicBeatState
 							}, 0);
 						}
 
-						phillyTrain = new FlxSprite(2000, -50).loadGraphic(Paths.image('space/zippyrocks'));
+						phillyTrain = new FlxSprite(2000, -50).loadGraphic(Paths.image('zippyrocks','space'));
 						if(FlxG.save.data.distractions){
 							add(phillyTrain);
 						}
@@ -1080,7 +1081,7 @@ class PlayState extends MusicBeatState
 						trainSound = new FlxSound().loadEmbedded(Paths.sound('asteroids_pass'));
 						FlxG.sound.list.add(trainSound);
 									
-						var spacerocks:FlxSprite = new FlxSprite(-360, -30).loadGraphic(Paths.image('space/darkSpacerocks'));	
+						var spacerocks:FlxSprite = new FlxSprite(-360, -30).loadGraphic(Paths.image('darkSpacerocks','space'));	
 						spacerocks.updateHitbox();			
 						spacerocks.antialiasing = true;
 						spacerocks.scrollFactor.set(0.4, 0.4);
@@ -1096,7 +1097,7 @@ class PlayState extends MusicBeatState
 						}, 0);
 
 						bgBreak = new FlxSprite(-320, -500);
-						bgBreak.frames = Paths.getSparrowAtlas('space/bgBreak');
+						bgBreak.frames = Paths.getSparrowAtlas('bgBreak','space');
 						bgBreak.animation.addByPrefix('init', 'Initial', 12, false);
 						bgBreak.animation.addByPrefix('break1', '1st Break', 12, false);
 						bgBreak.animation.addByPrefix('break2', '2nd Break', 12, false);
@@ -1111,7 +1112,7 @@ class PlayState extends MusicBeatState
 						if (PlayState.SONG.song.toLowerCase()=='security')
 						{
 							spacestageAlt = new FlxSprite(-500, -330);
-							spacestageAlt.frames = Paths.getSparrowAtlas('space/spacestageAlt');
+							spacestageAlt.frames = Paths.getSparrowAtlas('spacestageAlt','space');
 							spacestageAlt.animation.addByPrefix('bop', 'Stage Bop', 24, false);
 							spacestageAlt.antialiasing = true;
 							spacestageAlt.setGraphicSize(Std.int(spacestageAlt.width * 1.2));
@@ -1121,7 +1122,7 @@ class PlayState extends MusicBeatState
 						else
 						{
 							spacestage = new FlxSprite(-500, -330);
-							spacestage.frames = Paths.getSparrowAtlas('space/spacestage');
+							spacestage.frames = Paths.getSparrowAtlas('spacestage','space');
 							spacestage.animation.addByPrefix('bop', 'Stage Bop', 24, false);
 							spacestage.antialiasing = true;
 							spacestage.setGraphicSize(Std.int(spacestage.width * 1.2));
@@ -1129,7 +1130,7 @@ class PlayState extends MusicBeatState
 							add(spacestage);	
 						}
 
-						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('space/spacerocksFG'));
+						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('spacerocksFG','space'));
 						spacerocksFG.setGraphicSize(Std.int(spacerocksFG.width * 1.3));
 						spacerocksFG.updateHitbox();			
 						spacerocksFG.antialiasing = true;
@@ -1146,7 +1147,7 @@ class PlayState extends MusicBeatState
 						}, 0);
 
 						specialAnim = new FlxSprite(-340, -70);
-						specialAnim.frames = Paths.getSparrowAtlas('space/specialAnim');
+						specialAnim.frames = Paths.getSparrowAtlas('specialAnim','space');
 						specialAnim.animation.addByPrefix('pose', 'Void Pose', 12, false);
 						specialAnim.animation.addByPrefix('wink', 'Void Wink', 12, false);
 						specialAnim.animation.addByPrefix('flinch', 'Flinch A', 12, false);
@@ -1165,7 +1166,7 @@ class PlayState extends MusicBeatState
 
 						defaultCamZoom = 0.60;
 						
-						var tintedSpaceBG:FlxSprite = new FlxSprite(-500, -220).loadGraphic(Paths.image('space/tintedSpaceBG'));
+						var tintedSpaceBG:FlxSprite = new FlxSprite(-500, -220).loadGraphic(Paths.image('tintedSpaceBG','space'));
 						tintedSpaceBG.setGraphicSize(Std.int(tintedSpaceBG.width * 1.7));
 						tintedSpaceBG.updateHitbox();
 						tintedSpaceBG.antialiasing = true;
@@ -1173,7 +1174,7 @@ class PlayState extends MusicBeatState
 						tintedSpaceBG.active = false;
 						add(tintedSpaceBG);
 
-						// var oblivionSpace:FlxSprite = new FlxSprite(30, -140).loadGraphic(Paths.image('space/oblivionSpace'));
+						// var oblivionSpace:FlxSprite = new FlxSprite(30, -140).loadGraphic(Paths.image('oblivionSpace','space'));
 						// oblivionSpace.setGraphicSize(Std.int(oblivionSpace.width * 1.5));
 						// oblivionSpace.updateHitbox();
 						// oblivionSpace.antialiasing = true;
@@ -1182,7 +1183,7 @@ class PlayState extends MusicBeatState
 						// add(oblivionSpace);
 
 						// oblivionBG = new FlxSprite(-720, -210);
-						// oblivionBG.frames = Paths.getSparrowAtlas('space/oblivionBG');
+						// oblivionBG.frames = Paths.getSparrowAtlas('oblivionBG','space');
 						// oblivionBG.animation.addByPrefix('bop', 'BG Bop', 24, false);
 						// oblivionBG.antialiasing = true;
 						// oblivionBG.scrollFactor.set(0.2, 0.2);
@@ -1190,7 +1191,7 @@ class PlayState extends MusicBeatState
 						// oblivionBG.updateHitbox();
 						// add(oblivionBG);
 
-						oblivionDark1 = new FlxSprite(-720, -240).loadGraphic(Paths.image('space/oblivionDark1'));
+						oblivionDark1 = new FlxSprite(-720, -240).loadGraphic(Paths.image('oblivionDark1','space'));
 						oblivionDark1.setGraphicSize(Std.int(oblivionDark1.width * 1.25));
 						oblivionDark1.updateHitbox();
 						oblivionDark1.antialiasing = true;
@@ -1198,7 +1199,7 @@ class PlayState extends MusicBeatState
 						oblivionDark1.active = false;
 						add(oblivionDark1);
 
-						oblivionDark2 = new FlxSprite(-720, -240).loadGraphic(Paths.image('space/oblivionDark2'));
+						oblivionDark2 = new FlxSprite(-720, -240).loadGraphic(Paths.image('oblivionDark2','space'));
 						oblivionDark2.setGraphicSize(Std.int(oblivionDark2.width * 1.4));
 						oblivionDark2.updateHitbox();
 						oblivionDark2.antialiasing = true;
@@ -1206,7 +1207,7 @@ class PlayState extends MusicBeatState
 						oblivionDark2.active = false;
 						add(oblivionDark2);
 
-						oblivionDark3 = new FlxSprite(-720, -240).loadGraphic(Paths.image('space/oblivionDark3'));
+						oblivionDark3 = new FlxSprite(-720, -240).loadGraphic(Paths.image('oblivionDark3','space'));
 						oblivionDark3.setGraphicSize(Std.int(oblivionDark3.width * 1.6));
 						oblivionDark3.updateHitbox();
 						oblivionDark3.antialiasing = true;
@@ -1214,7 +1215,7 @@ class PlayState extends MusicBeatState
 						oblivionDark3.active = false;
 						add(oblivionDark3);
 
-						holoBroken = new FlxSprite(-900, 200).loadGraphic(Paths.image('space/holoBroken'));
+						holoBroken = new FlxSprite(-900, 200).loadGraphic(Paths.image('holoBroken','space'));
 						holoBroken.setGraphicSize(Std.int(holoBroken.width * 1.4));
 						holoBroken.updateHitbox();
 						holoBroken.antialiasing = true;
@@ -1230,7 +1231,7 @@ class PlayState extends MusicBeatState
 								FlxTween.angle(holoBroken, 180, 360, 15);
 						}, 0);
 						
-						// spaceBGflash = new FlxSprite(-450, -160).loadGraphic(Paths.image('space/spaceBGflash'));
+						// spaceBGflash = new FlxSprite(-450, -160).loadGraphic(Paths.image('spaceBGflash','space'));
 						// spaceBGflash.setGraphicSize(Std.int(spaceBGflash.width * 1.5));
 						// spaceBGflash.updateHitbox();
 						// spaceBGflash.antialiasing = true;
@@ -1241,7 +1242,7 @@ class PlayState extends MusicBeatState
 						// }	
 
 						bgGlitch = new FlxSprite(-820, -680);
-						bgGlitch.frames = Paths.getSparrowAtlas('space/bgGlitch');
+						bgGlitch.frames = Paths.getSparrowAtlas('bgGlitch','space');
 						bgGlitch.animation.addByPrefix('glitch', 'Glitch FX', 10, true);
 						bgGlitch.antialiasing = true;
 						bgGlitch.scrollFactor.set(0.3, 0.3);
@@ -1252,7 +1253,7 @@ class PlayState extends MusicBeatState
 
 						bgGlitch.animation.play('glitch', true);
 
-						phillyTrain = new FlxSprite(2000, -50).loadGraphic(Paths.image('space/zippyrocks'));
+						phillyTrain = new FlxSprite(2000, -50).loadGraphic(Paths.image('zippyrocks','space'));
 						if(FlxG.save.data.distractions){
 							add(phillyTrain);
 						}
@@ -1261,7 +1262,7 @@ class PlayState extends MusicBeatState
 						FlxG.sound.list.add(trainSound);
 
 						neoBoppin = new FlxSprite(-540, -240);
-						neoBoppin.frames = Paths.getSparrowAtlas('space/neoBop');
+						neoBoppin.frames = Paths.getSparrowAtlas('neoBop','space');
 						neoBoppin.animation.addByPrefix('bop', 'Neo Boppin', 24, false);
 						neoBoppin.antialiasing = true;
 						neoBoppin.scrollFactor.set(0.5, 0.5);
@@ -1270,14 +1271,14 @@ class PlayState extends MusicBeatState
 						add(neoBoppin);		
 
 						spacestage = new FlxSprite(-500, -330);
-						spacestage.frames = Paths.getSparrowAtlas('space/spacestage');
+						spacestage.frames = Paths.getSparrowAtlas('spacestage','space');
 						spacestage.animation.addByPrefix('bop', 'Stage Bop', 24, false);
 						spacestage.antialiasing = true;
 						spacestage.setGraphicSize(Std.int(spacestage.width * 1.2));
 						spacestage.updateHitbox();
 						add(spacestage);	
 
-						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('space/spacerocksFG'));
+						var spacerocksFG:FlxSprite = new FlxSprite(-1620, -160).loadGraphic(Paths.image('spacerocksFG','space'));
 						spacerocksFG.setGraphicSize(Std.int(spacerocksFG.width * 1.3));
 						spacerocksFG.updateHitbox();			
 						spacerocksFG.antialiasing = true;
@@ -1294,7 +1295,7 @@ class PlayState extends MusicBeatState
 						}, 0);
 
 						specialAnim = new FlxSprite(-340, -70); //-510, -20
-						specialAnim.frames = Paths.getSparrowAtlas('space/specialAnim');
+						specialAnim.frames = Paths.getSparrowAtlas('specialAnim','space');
 						specialAnim.animation.addByPrefix('scream', 'Scream', 20, true);
 						specialAnim.animation.addByPrefix('succ', 'Succ', 20, true);
 						specialAnim.animation.addByPrefix('stunned', 'Stunned', 12, true);
@@ -1304,7 +1305,7 @@ class PlayState extends MusicBeatState
 						specialAnim.antialiasing = true;
 						specialAnim.updateHitbox();
 
-						camTint = new FlxSprite(-450, -410).loadGraphic(Paths.image('space/camTint'));
+						camTint = new FlxSprite(-450, -410).loadGraphic(Paths.image('camTint','space'));
 						camTint.setGraphicSize(Std.int(camTint.width * 1.44));
 						camTint.updateHitbox();
 						camTint.antialiasing = true;
@@ -1320,7 +1321,7 @@ class PlayState extends MusicBeatState
 
 						defaultCamZoom = 0.75;
 
-						var metroSky:FlxSprite = new FlxSprite(-300, -220).loadGraphic(Paths.image('space/metroSky'));
+						var metroSky:FlxSprite = new FlxSprite(-300, -220).loadGraphic(Paths.image('metroSky','space'));
 						metroSky.setGraphicSize(Std.int(metroSky.width * 1.3));
 						metroSky.updateHitbox();
 						metroSky.antialiasing = true;
@@ -1328,7 +1329,7 @@ class PlayState extends MusicBeatState
 						metroSky.active = false;
 						add(metroSky);
 
-						var metroCityBG:FlxSprite = new FlxSprite(-200, 230).loadGraphic(Paths.image('space/metroCityBG'));
+						var metroCityBG:FlxSprite = new FlxSprite(-200, 230).loadGraphic(Paths.image('metroCityBG','space'));
 						metroCityBG.setGraphicSize(Std.int(metroCityBG.width * 1.2));
 						metroCityBG.updateHitbox();
 						metroCityBG.antialiasing = true;
@@ -1337,7 +1338,7 @@ class PlayState extends MusicBeatState
 						metroCityBG.active = false;
 						add(metroCityBG);
 
-						var metroLightB:FlxSprite = new FlxSprite(-120, 50).loadGraphic(Paths.image('space/metroLightB'));
+						var metroLightB:FlxSprite = new FlxSprite(-120, 50).loadGraphic(Paths.image('metroLightB','space'));
 						metroLightB.setGraphicSize(Std.int(metroLightB.width * 1.1));
 						metroLightB.updateHitbox();
 						metroLightB.antialiasing = true;
@@ -1355,7 +1356,7 @@ class PlayState extends MusicBeatState
 									FlxTween.angle(metroLightB, metroLightB.angle, -20, 4, {ease: FlxEase.quadInOut});
 							}, 0);
 
-						var metroLightG:FlxSprite = new FlxSprite(680, 50).loadGraphic(Paths.image('space/metroLightG'));
+						var metroLightG:FlxSprite = new FlxSprite(680, 50).loadGraphic(Paths.image('metroLightG','space'));
 						metroLightG.setGraphicSize(Std.int(metroLightG.width * 1.1));
 						metroLightG.updateHitbox();
 						metroLightG.antialiasing = true;
@@ -1373,7 +1374,7 @@ class PlayState extends MusicBeatState
 									FlxTween.angle(metroLightG, metroLightG.angle, 20, 5, {ease: FlxEase.quadInOut});
 							}, 0);
 
-						var metroRoof:FlxSprite = new FlxSprite(-570, 40).loadGraphic(Paths.image('space/metroRoof'));
+						var metroRoof:FlxSprite = new FlxSprite(-570, 40).loadGraphic(Paths.image('metroRoof','space'));
 						metroRoof.setGraphicSize(Std.int(metroRoof.width * 1.4));
 						metroRoof.updateHitbox();
 						metroRoof.antialiasing = true;
@@ -1733,7 +1734,7 @@ class PlayState extends MusicBeatState
 			songPosBar.createFilledBar(FlxColor.GRAY, FlxColor.LIME);
 			add(songPosBar);
 
-			var songName = new FlxText(songPosBG.x + (songPosBG.width / 2) - (SONG.song.length * 5), songPosBG.y, 0, SONG.song, 16);
+			var songName = new FlxText(songPosBG.x + (songPosBG.width / 2) - (SONG.song.length * 5), songPosBG.y, 0, SONG.song + " " + "[VS Void by Starbreak]", 16);
 			if (PlayStateChangeables.useDownscroll)
 				songName.y -= 3;
 			songName.setFormat(Paths.font("vcr.ttf"), 16, FlxColor.WHITE, RIGHT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
@@ -1769,12 +1770,19 @@ class PlayState extends MusicBeatState
 			kadeEngineWatermark = new FlxText(4,healthBarBG.y 
 				+ 50,0,
 				SONG.song
-				+ " - "
+				+ " "
 				+ CoolUtil.difficultyFromInt(storyDifficulty)
-				+ (Main.watermarks ? " | VsVoid by Starbreak" : ""), 16);
+				//+ (Main.watermarks ? " - KE " + MainMenuState.kadeEngineVer : ""), 16);
+				+ (Main.watermarks ? " - KE " + MainMenuState.kadeEngineVer + "": ""), 16);
+				//+ (Main.watermarks ? " - VsVoid by Starbreak" : ""), 16);
 			kadeEngineWatermark.setFormat(Paths.font("vcr.ttf"), 16, FlxColor.WHITE, RIGHT, FlxTextBorderStyle.OUTLINE,FlxColor.BLACK);
 			kadeEngineWatermark.scrollFactor.set();
 			add(kadeEngineWatermark);
+									//	x    y
+			//VoidWatermark = new FlxText(1000,healthBarBG.y + 50,0, ("VS Void by Starbreak"), 24);
+			//	VoidWatermark.setFormat(Paths.font("vcr.ttf"), 24, FlxColor.WHITE, RIGHT, FlxTextBorderStyle.OUTLINE,FlxColor.BLACK);
+			//	VoidWatermark.scrollFactor.set();
+			//	add(VoidWatermark);
 
 		}
 		else
@@ -1783,9 +1791,9 @@ class PlayState extends MusicBeatState
 			kadeEngineWatermark = new FlxText(4, healthBarBG.y
 				+ 50, 0,
 				SONG.song
-				+ " - "
+				+ " "
 				+ CoolUtil.difficultyFromInt(storyDifficulty)
-				+ (Main.watermarks ? " | KE " + MainMenuState.kadeEngineVer : ""), 16);
+				+ (Main.watermarks ? " - KE " + MainMenuState.kadeEngineVer : ""), 16);
 			kadeEngineWatermark.setFormat(Paths.font("vcr.ttf"), 16, FlxColor.WHITE, RIGHT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
 			kadeEngineWatermark.scrollFactor.set();
 			add(kadeEngineWatermark);
@@ -1793,6 +1801,7 @@ class PlayState extends MusicBeatState
 
 		if (PlayStateChangeables.useDownscroll)
 			kadeEngineWatermark.y = FlxG.height * 0.9 + 45;
+			//VoidWatermark.y = FlxG.height * 0.9 + 45;
 
 		scoreTxt = new FlxText(FlxG.width / 2 - 235, healthBarBG.y + 50, 0, "", 20);
 
@@ -2809,7 +2818,7 @@ class PlayState extends MusicBeatState
 					}
 
 				case 'spacey':
-					babyArrow.frames = Paths.getSparrowAtlas('NOTE_assets_spacey');
+					babyArrow.frames = Paths.getSparrowAtlas('NOTE_assets_spacey','space');
 					for (j in 0...4)
 					{
 						babyArrow.animation.addByPrefix(dataColor[j], 'arrow' + dataSuffix[j]);	
@@ -2830,7 +2839,7 @@ class PlayState extends MusicBeatState
 					babyArrow.setGraphicSize(Std.int(babyArrow.width * 0.7));
 
 				case 'dark':
-					babyArrow.frames = Paths.getSparrowAtlas('NOTE_assets_dark');
+					babyArrow.frames = Paths.getSparrowAtlas('NOTE_assets_dark','space');
 					for (j in 0...4)
 					{
 						babyArrow.animation.addByPrefix(dataColor[j], 'arrow' + dataSuffix[j]);	
@@ -3712,7 +3721,7 @@ class PlayState extends MusicBeatState
 
 		if (curSong == 'Event Horizon')
 		{
-		/*	var coolflash:FlxSprite = new FlxSprite(-450, -410).loadGraphic(Paths.image('space/coolflash'));
+		/*	var coolflash:FlxSprite = new FlxSprite(-450, -410).loadGraphic(Paths.image('coolflash','space'));
 			coolflash.setGraphicSize(Std.int(coolflash.width * 1.5));
 			coolflash.updateHitbox();
 			coolflash.antialiasing = true;
@@ -5378,7 +5387,7 @@ class PlayState extends MusicBeatState
 		FlxG.stage.window.onFocusIn.add(focusIn);
 
 		var ourSource:String = "assets/videos/daWeirdVid/dontDelete.webm";
-		WebmPlayer.SKIP_STEP_LIMIT = 90;
+		//WebmPlayer.SKIP_STEP_LIMIT = 90;
 		var str1:String = "WEBM SHIT";
 		webmHandler = new WebmHandler();
 		webmHandler.source(ourSource);

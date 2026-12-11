@@ -353,7 +353,7 @@ class TitleState extends MusicBeatState
 					}
 					else
 			*/		{
-						FlxG.switchState(new MainMenuState());
+						FlxG.switchState(new MainMenuState()); //well Starbreak, that's one way to get rid of that pop-up. lmfao. -kp08_
 					}
 				}
 				

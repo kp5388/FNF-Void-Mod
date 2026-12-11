@@ -102,7 +102,7 @@ class Character extends FlxSprite
 				antialiasing = false;
 
 			case 'gf-night':
-				tex = Paths.getSparrowAtlas('gfNight','shared',true);
+				tex = Paths.getSparrowAtlas('gfNight','space',true);
 				frames = tex;
 				animation.addByPrefix('cheer', 'GF Cheer', 24, false);
 				animation.addByPrefix('singLEFT', 'GF left note', 24, false);
@@ -116,7 +116,7 @@ class Character extends FlxSprite
 				animation.addByIndices('hairFall', "GF Dancing Beat Hair Landing", [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "", 24, false);
 				animation.addByPrefix('scared', 'GF FEAR', 24);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 				playAnim('danceRight');
 
@@ -297,7 +297,7 @@ class Character extends FlxSprite
 				flipX = true;
 
 			case 'bf-night':
-				var tex = Paths.getSparrowAtlas('bfNight','shared',true);
+				var tex = Paths.getSparrowAtlas('bfNight','space',true);
 				frames = tex;
 
 				trace(tex.frames.length);
@@ -319,7 +319,7 @@ class Character extends FlxSprite
 
 				// animation.addByPrefix('scared', 'BF idle shaking', 24);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 				playAnim('idle');
 
@@ -434,7 +434,7 @@ class Character extends FlxSprite
 				playAnim('idle');
 
 	        case 'void':
-		        frames = Paths.getSparrowAtlas('characters/void_assets');
+		        frames = Paths.getSparrowAtlas('characters/void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 20, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 20, false);
@@ -454,12 +454,12 @@ class Character extends FlxSprite
 				animation.addByPrefix('sickintro', 'Void Intro', 12, false);
 				animation.addByPrefix('confused', 'Void Confused', 12, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'mad-void':
-		        frames = Paths.getSparrowAtlas('characters/mad_void_assets');
+		        frames = Paths.getSparrowAtlas('characters/mad_void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 20, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 20, false);
@@ -471,12 +471,12 @@ class Character extends FlxSprite
 		        animation.addByPrefix('singLEFT-alt', 'Void Left Note Hype', 20, false);
 		        animation.addByPrefix('singRIGHT-alt', 'Void Right Note Hype', 26, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'hurt-void':
-		        frames = Paths.getSparrowAtlas('characters/hurt_void_assets');
+		        frames = Paths.getSparrowAtlas('characters/hurt_void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 12, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 12, false);
@@ -494,13 +494,13 @@ class Character extends FlxSprite
 				animation.addByPrefix('snap', 'Snap A', 20, false);
 				animation.addByPrefix('secondsnap', 'Snap B', 12, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 				updateHitbox();
 
 		        playAnim('idle');
 
 			case 'darkcrazed-void':
-		        frames = Paths.getSparrowAtlas('characters/darkcrazed_void_assets');
+		        frames = Paths.getSparrowAtlas('characters/darkcrazed_void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 20, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 20, false);
@@ -512,12 +512,12 @@ class Character extends FlxSprite
 		        animation.addByPrefix('singLEFT-alt', 'Void Left Note Hype', 20, false);
 		        animation.addByPrefix('singRIGHT-alt', 'Void Right Note Hype', 26, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'crazed-void':
-		        frames = Paths.getSparrowAtlas('characters/crazed_void_assets');
+		        frames = Paths.getSparrowAtlas('characters/crazed_void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 20, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 20, false);
@@ -529,12 +529,12 @@ class Character extends FlxSprite
 		        animation.addByPrefix('singLEFT-alt', 'Void Left Note Hype', 20, false);
 		        animation.addByPrefix('singRIGHT-alt', 'Void Right Note Hype', 26, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'ac-void':
-				frames = Paths.getSparrowAtlas('characters/ac_void_assets');
+				frames = Paths.getSparrowAtlas('characters/ac_void_assets','space');
 		        animation.addByPrefix('idle', 'Void Idle', 16, false);
 		        animation.addByPrefix('singUP', 'Void Up Note Chill', 20, false);
 		        animation.addByPrefix('singDOWN', 'Void Down Note Chill', 20, false);
@@ -553,12 +553,12 @@ class Character extends FlxSprite
 
 			//	animation.addByPrefix('sickintro', 'Void Intro', 12, false);
 
-				loadOffsetFile(curCharacter);
+				OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'accretions':
-		        frames = Paths.getSparrowAtlas('characters/accretion_assets');
+		        frames = Paths.getSparrowAtlas('characters/accretion_assets','space');
 		        animation.addByPrefix('idle', 'Accretions Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Accretions Up Note', 12, false);
 		        animation.addByPrefix('singDOWN', 'Accretions Down Note', 12, false);
@@ -567,12 +567,12 @@ class Character extends FlxSprite
 
 				animation.addByPrefix('cough', 'Accretions Cough', 12, false);
 
-				//loadOffsetFile(curCharacter);
+				//OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'starbreak':
-		        frames = Paths.getSparrowAtlas('characters/starbreak_assets');
+		        frames = Paths.getSparrowAtlas('characters/starbreak_assets','space');
 		        animation.addByPrefix('idle', 'Star Idle', 24, false);
 		        animation.addByPrefix('singUP', 'Star Up Note Sing', 12, false);
 		        animation.addByPrefix('singDOWN', 'Star Down Note Sing', 12, false);
@@ -584,12 +584,12 @@ class Character extends FlxSprite
 		        animation.addByPrefix('singLEFT-alt', 'Star Left Note Play', 12, false);
 		        animation.addByPrefix('singRIGHT-alt', 'Star Right Note Play', 12, false);
 
-				//loadOffsetFile(curCharacter);
+				//OffsetLoaderAlt(curCharacter);
 
 		        playAnim('idle');
 
 			case 'starbreak-night':
-				frames = Paths.getSparrowAtlas('characters/starbreakNight');
+				frames = Paths.getSparrowAtlas('characters/starbreakNight','space');
 				animation.addByPrefix('idle', 'Star Idle', 24, false);
 				animation.addByPrefix('singUP', 'Star Up Note Sing', 12, false);
 				animation.addByPrefix('singDOWN', 'Star Down Note Sing', 12, false);
@@ -601,7 +601,7 @@ class Character extends FlxSprite
 				animation.addByPrefix('singLEFT-alt', 'Star Left Note Play', 12, false);
 				animation.addByPrefix('singRIGHT-alt', 'Star Right Note Play', 12, false);
 
-				//loadOffsetFile(curCharacter);
+				//OffsetLoaderAlt(curCharacter);
 
 				playAnim('idle');
         }
@@ -641,6 +641,17 @@ class Character extends FlxSprite
 			addOffset(data[0], Std.parseInt(data[1]), Std.parseInt(data[2]));
 		}
 	}
+
+	public function OffsetLoaderAlt(character:String)
+		{
+			var offset:Array<String> = CoolUtil.coolTextFile(Paths.txt('images/characters/' + character + "Offsets", 'space'));
+	
+			for (i in 0...offset.length)
+			{
+				var data:Array<String> = offset[i].split(' ');
+				addOffset(data[0], Std.parseInt(data[1]), Std.parseInt(data[2]));
+			}
+		}	
 
 	override function update(elapsed:Float)
 	{
